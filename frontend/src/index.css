@@ -1,0 +1,27 @@
+*{
+margin: 0%;
+padding: 0%;
+
+box-sizing: border-box;
+}
+body {
+margin: 0%;
+padding: 0%;
+height: 100%;
+width: 100%;
+/* overflow: hidden; */
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+background-color: #1A1A2E;
+
+ /* background-image: linear-gradient(to right, #60A5FA, #2563EB); */
+  /* background-image: linear-gradient(to right, #A855F7, #6366F1, #3B82F6); */
+/* background: linear-gradient(90deg, #1f2937 0%, #1d4ed8 50%, #111827 100%); */
+ /* background-color: #1f2937; */
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
